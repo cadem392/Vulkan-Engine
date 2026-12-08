@@ -1,0 +1,10 @@
+# CMake build output
+build/
+cmake-build-*/
+
+# Editor / language-server caches
+.cache/
+.vscode/*
+!.vscode/settings.json
+.idea/
+.DS_Store
