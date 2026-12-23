@@ -2,6 +2,7 @@
 #include <exception>
 
 #include "vke/window.hpp"
+#include "vke/renderer/instance.hpp"
 
 int main() {
     try {
@@ -11,6 +12,13 @@ int main() {
             .height = 720,
             .resizable = true
         });
+
+        vke::Instance instance({
+            .appName = "Vulkan Engine App",
+            .enableValidationLayers = true
+        });
+
+        std::printf("Vulkan instance created successfully!\n");
 
         while (!window.shouldClose()) {
             window.pollEvents();
